@@ -14,7 +14,10 @@ nav:
   - About the Engineer: aboutme/index.md
   - Portfolio Overview: portfolio-overview.md
  - Personal Projects:
-    - EA888.3: personal-projects/EA888.3/index.md
+    - EA888.3PistonCrankShaftAssembly: personal-projects/EA888.3PistonCrankShaftAssembly/index.md
+    - LiDARCar: personal-projects/LiDARCar/index.md
+    - AirEngine: personal-projects/AirEngine/index.md
+    - ToiletryCase: personal-projects/ToiletryCase/index.md
   - Engineering Assignments:
     - A1: assignments/A01/index.md
     - A2: assignments/A02/index.md
