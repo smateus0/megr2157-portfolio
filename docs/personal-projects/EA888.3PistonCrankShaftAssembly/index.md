@@ -9,7 +9,7 @@ Modeled a rotating piston, connecting rod, and crankshaft assembly in **Creo Par
 
 - **Programs Used:** Creo Parametric and Microsoft Excel
 - **Project Scope:** Multi-part assembly, drawings, kinematic simulation
-- **Artifacts:** [EA888.3 Dimensions Spreadsheet (Password: creo)](dimensions.xlsx](https://studentuncc-my.sharepoint.com/:x:/g/personal/smateus_charlotte_edu/IQCt_sHdw9TkT7cTBnWgq_tkAcI5_YlmrqBdC-QDIoLq04c)
+- **Artifacts:** [EA888.3 Dimensions Spreadsheet (Password: creo)](https://studentuncc-my.sharepoint.com/:x:/g/personal/smateus_charlotte_edu/IQCt_sHdw9TkT7cTBnWgq_tkAcI5_YlmrqBdC-QDIoLq04c)
 
 
 ## Engineering & Design Highlights
