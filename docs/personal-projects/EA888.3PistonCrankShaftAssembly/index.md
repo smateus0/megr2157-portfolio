@@ -39,7 +39,7 @@ Modeled a rotating piston, connecting rod, and crankshaft assembly in **Creo Par
 
 ## Motion Simulation & Assembly Views
 <video width="100%" controls>
-  <source src="creo ea888.3 cad model" type="video/mp4">
+  <source src="creo ea888.3 cad model.mp4" type="video/mp4">
 </video>
 
 
