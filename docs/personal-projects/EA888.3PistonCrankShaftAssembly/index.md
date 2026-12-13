@@ -26,7 +26,7 @@ Modeled a rotating piston, connecting rod, and crankshaft assembly in **Creo Par
 
 
 ### Front View
-![ea888.3_github_overview4](ea888.3_github_overview4.p
+![ea888.3_github_overview4](ea888.3_github_overview4.png)
 
 
 ### Side View
