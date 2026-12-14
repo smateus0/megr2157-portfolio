@@ -1,6 +1,6 @@
 # Pneumatic Air Engine — CAD Modeling & Manual Machining
 
-![Air Engine CAD Assembly](air_engine_assembly.png)
+![air_engine_overview3](air_engine_overview3.png)
 
 
 Designed, engineered tolerance and manually machined an operational reciprocating pneumatic air engine through a two-course program (**ENGR 1202** and **MEGR 2156**). From the fully constrained **Creo Parametric** assembly, I manually machined all the metallic components using manual lathes, vertical milling machines and arbor presses to achieve **5,700 RPM at 85 PSI** on a 2 lb engine.
@@ -28,6 +28,10 @@ Designed, engineered tolerance and manually machined an operational reciprocatin
 - **Design for Manufacturing (DFM):** Created dimensioned 2D drawings of the engineered design containing machining tolerances on the bore, shaft, and mating surfaces that would allow an airtight seal but would not bind.
 
 
+<video width="100%" controls autoplay loop muted playsinline>
+  <source src="AIRENGINERUN1.mp4" type="video/mp4">
+</video>
+
 ## Phase 2: Manual Machining, Assembly & Testing (MEGR 2156)
 
 
@@ -41,5 +45,5 @@ Designed, engineered tolerance and manually machined an operational reciprocatin
 
 
 ### Machined Hardware
-![air_engine_overview2](air_engine_overview2.png)
+![air_overview2](air_engine_overview2.png)
 *Completed ~2 lb machined metal air engine fabricated on manual lathes and mills.*
