@@ -45,5 +45,5 @@ Designed, engineered tolerance and manually machined an operational reciprocatin
 
 
 ### Machined Hardware
-![air_overview2](air_engine_overview2.png)
+![air_engine_overview4](air_engine_overview4.jpeg)
 *Completed ~2 lb machined metal air engine fabricated on manual lathes and mills.*
