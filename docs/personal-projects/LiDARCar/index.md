@@ -51,9 +51,7 @@ Here is the circuit diagram for two of the four DC motors to the Raspberry Pi 5.
 
 
 ### Video Demo
-<video width="100%" controls autoplay loop muted playsinline>
-  <source src="Timelapse_video_LiDAR.mp4" type="video/mp4">
-</video>
+[Can be found in our Google Drive folder, video labeled "Timelapse_video_LiDAR"](https://drive.google.com/drive/folders/1j_jros9zIEXesS_UdzClqJTqUcgCX5Nm?usp=drive_link)
 
 
 
@@ -92,7 +90,4 @@ LiDAR Scan:
 
 
 ## Video Explanation
-
-<video width="100%" controls>
-  <source src="LiDARCar.mov" type="video/mp4">
-</video>
+[Can be found in our Google Drive Folder, video labeled "LiDARCar.mov"](https://drive.google.com/drive/folders/1j_jros9zIEXesS_UdzClqJTqUcgCX5Nm?usp=drive_link)
