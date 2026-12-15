@@ -1,6 +1,6 @@
 # Pocket-Sized Portable Toiletries Case (ENGR 1202)
 
-![Toiletry Case Fully Enclosed View](fully_enclosed.png)
+![toiletry_overview1](toiletry_overview1.png)
 
 
 Worked with a three-person team for **ENGR 1202** to create a portable personal hygiene storage organizer in **Creo Parametric**. My responsibilities included the full design process and CAD assembly. Dimensions are **7 in × 5 in × 4.5 in**, and the organizer is made of **Polypropylene**; it can hold **8 hygiene products** individually.
@@ -29,12 +29,12 @@ Worked with a three-person team for **ENGR 1202** to create a portable personal 
 ## Creo Parametric Gallery (Colored CAD Renders)
 
 ### Fully Enclosed & Open Interior Configuration
-![toiletry_overview1](toiletry_overview1.png)
+
+
+![toiletry_overview2](toiletry_overview2.png)
 
 
 *Compact 7 in × 5 in × 4.5 in closed profile with side sliding doors latched and upper lid secured.*
-
-![toiletry_overview2](toiletry_overview2.png)
 
 
 *Open configuration showing the 8 dedicated hygiene pockets, horizontal toothbrush bay, and upper hanging hooks.*
